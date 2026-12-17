@@ -1,0 +1,1 @@
+﻿Quelle: https://github.com/gamedev-skills/awesome-gamedev-agent-skills @ 5e8c07b9b0298fc565b7336cc5f6e4f2fe655509 (Apache-2.0), kopiert 15.12.2026: unity\unity-csharp-scripting, unity\unity-scriptableobjects, unity\unity-animation, unity\unity-build-pipeline, unity\unity-build-size, disciplines\save-systems, disciplines\game-ui-ux, genres\rpg
